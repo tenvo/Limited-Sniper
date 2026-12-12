@@ -1,0 +1,70 @@
+{
+  "dry_run": true,
+  "poll_interval_seconds": 2,
+  "max_total_spend": 500,
+  "keep_min_balance": 0,
+  "discord_webhook": "",
+  "webhook_ping_everyone": false,
+  "webhook_ping_user_id": "",
+  "webhook_embeds": true,
+  "webhook_avatar": true,
+  "webhook_username": "pancake fan club",
+  "embed_footer_text": "pancake fan club: discord.gg/QrJV3HcJDP",
+  "embed_icon": "icon.png",
+  "notify": {
+    "start": true,
+    "stop": true,
+    "purchase": true,
+    "lost_race": true,
+    "missed_listing": true,
+    "errors": true,
+    "rate_limited": false,
+    "heartbeat_hours": 6,
+    "price_change": true,
+    "price_change_cooldown_seconds": 60
+  },
+  "skip_projected": true,
+  "projection_threshold": 0.25,
+  "rap_source": "rolimons",
+  "cookie_env": "ROBLOSECURITY",
+  "check_without_cookie": false,
+  "max_owned": 0,
+  "anonymous_mode": false,
+  "proxies": {
+    "enabled": false,
+    "list": [],
+    "file": ""
+  },
+  "discord_bot": {
+    "enabled": false,
+    "token_env": "DISCORD_BOT_TOKEN",
+    "token": "",
+    "owner_ids": [],
+    "guild_ids": [],
+    "keep_running_when_idle": true
+  },
+  "scanner": {
+    "enabled": false,
+    "scan_interval_seconds": 120,
+    "max_buys": 3,
+    "max_price_per_item": 50,
+    "blacklist_keywords": [],
+    "skip_projected": true,
+    "cheap": {
+      "enabled": true,
+      "max_price": 50
+    },
+    "rap": {
+      "enabled": false,
+      "max_rap_ratio": 0.7,
+      "min_rap": 1000
+    }
+  },
+  "items": [
+    {
+      "asset_id": 1365767,
+      "max_price": 300,
+      "max_quantity": 1
+    }
+  ]
+}

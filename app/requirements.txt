@@ -1,0 +1,5 @@
+requests>=2.31
+# Optional, only for the Discord bot (discord_bot.enabled):
+# discord.py>=2.3
+# Optional, only for "Load cookie from browser" (Firefox works best):
+# browser-cookie3>=0.19
